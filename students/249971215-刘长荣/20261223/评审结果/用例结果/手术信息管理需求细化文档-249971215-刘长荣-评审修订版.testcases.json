@@ -34,9 +34,9 @@
       "actual": "",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "c392cfd412de9618cc3c5b581fbcd7f7",
+      "signature": "ee5d71cd8317b8823e108c73784fae5c",
       "bugId": ""
     },
     {
@@ -60,13 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "855653248c85702ef103a56aa2554e0d",
+      "signature": "d12c539a08137c26df769ed52ab8b4c4",
       "bugId": ""
     },
     {
@@ -94,9 +94,9 @@
       "actual": "",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "b900828d42ac4e04fda6d37997c8e680",
+      "signature": "174dfae1c3e605c549082ffbf1d31230",
       "bugId": ""
     },
     {
@@ -121,13 +121,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "9479299316bdd1841bebb7043c2f1760",
+      "signature": "1d27f5382d9bbdb5b9022ba2d683fd4b",
       "bugId": ""
     },
     {
@@ -155,9 +155,9 @@
       "actual": "",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "332044304e4488eba95eaf73587dd964",
+      "signature": "f6eb36ef0eb1acc2802b62b0409db220",
       "bugId": ""
     },
     {
@@ -181,13 +181,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "b37d916b8744a31b3c80185290404af2",
+      "signature": "1eade829012376195a5e3e62645571b2",
       "bugId": ""
     },
     {
@@ -211,13 +211,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "a20eb465fd59df99e8011fea4c1880a8",
+      "signature": "b9b703ed6240acaea432aeb2bd2f85ad",
       "bugId": ""
     },
     {
@@ -242,13 +242,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "5a5f98c8c0a69e0097e2f96b9155a9bd",
+      "signature": "60828bbc06e162da3c879adfc633fba8",
       "bugId": ""
     },
     {
@@ -276,9 +276,9 @@
       "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "ee553f34cb7d1a648bbc676675792ed5",
+      "signature": "80db2896edfdd903a1ef111ab6dbd1af",
       "bugId": ""
     },
     {
@@ -302,13 +302,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "90892e1fb911d79162cfcbde2875c43b",
+      "signature": "80508b20e3b1e4870ced794c109f7b2b",
       "bugId": ""
     },
     {
@@ -332,13 +332,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "22fe5a74a74155edbb2c766e6f7e6328",
+      "signature": "9721e3854372bd9f73e4707bb1adc680",
       "bugId": ""
     },
     {
@@ -363,13 +363,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "通过",
-      "actual": "",
+      "status": "跳过",
+      "actual": "依赖环境或前置数据未就绪，执行阻塞",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "a04d4ec31c7464dc4ef863e782a821f5",
+      "signature": "3b6fb136345b8b5d226ef9b0d582dc8c",
       "bugId": ""
     },
     {
@@ -397,9 +397,9 @@
       "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "fc951c5311931bbf3adb076e8062e513",
+      "signature": "dd000e72a9999505a337040cbf1bfab5",
       "bugId": ""
     },
     {
@@ -423,13 +423,13 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "7feebf010618c9e9d70a17b3630085e4",
+      "signature": "f82cd11149cb92d60cec77df0f980a64",
       "bugId": ""
     },
     {
@@ -452,13 +452,13 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "aa0fb4746d1da6ae92bbead7b6ef5eac",
+      "signature": "29b3ff2a1076550a9a6b5557c7e8b938",
       "bugId": ""
     },
     {
@@ -483,13 +483,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "e22e06f6765ae0bf0f52414570317b20",
+      "signature": "62d69904efe64d70fbd2aab9e0d6351b",
       "bugId": ""
     },
     {
@@ -513,13 +513,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "56de7f8d5736959f6d5773739e060674",
+      "signature": "a41d0e577814d1a4de07c1f64e490238",
       "bugId": ""
     },
     {
@@ -543,13 +543,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "6d35775f0321c94026a9df12d65a2611",
+      "signature": "ac90146d21318d7dd7c946a1e2097b68",
       "bugId": ""
     },
     {
@@ -578,9 +578,9 @@
       "actual": "",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "f865d5876a9d5ae684309b8d9b79503f",
+      "signature": "382a38e147af9cdbcb911834da199a5c",
       "bugId": ""
     },
     {
@@ -604,13 +604,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-ORG08-01",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "1d9d3d34a06abe2cefdba092a8e5b5c7",
+      "signature": "4e052ee589d10113062f7059bf065d43",
       "bugId": ""
     },
     {
@@ -634,13 +634,13 @@
         "列表条数不变"
       ],
       "trace": "F-ORG08-01",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "fdea5e5978788d17f8be848a511de139",
+      "signature": "785c20472019544e21be556e1b5b9ccf",
       "bugId": ""
     },
     {
@@ -664,13 +664,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-ORG08-01",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:00",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "ec8bc803058f36b07c6eb07d9663e0aa",
+      "signature": "dc2548fc04c6d1f63ed0d67aaa125df3",
       "bugId": ""
     },
     {
@@ -699,9 +699,9 @@
       "actual": "",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "9777944c8aff0fb3bb3e89355dca043b",
+      "signature": "379efabea84c190e8a7b785768d97bcc",
       "bugId": ""
     },
     {
@@ -725,13 +725,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-ORG08-02",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "96cec0ba85d9161f0abdba5a63eebf5b",
+      "signature": "c80783ca075758271270a3cc2627f819",
       "bugId": ""
     },
     {
@@ -759,9 +759,9 @@
       "actual": "",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "8e205a001d1047c764c64cc4ba79e48e",
+      "signature": "26e4d21ea8fc03e2f16e6262e4e0767f",
       "bugId": ""
     },
     {
@@ -785,13 +785,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-ORG08-02",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "26b55e35cadd1162d20a1a3c4656d3ec",
+      "signature": "2d03c66b250b6a13684d5aaeee580c69",
       "bugId": ""
     },
     {
@@ -820,9 +820,9 @@
       "actual": "",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "682a30f4d25caf6d4f29053e0ff191fe",
+      "signature": "ac9d3076a521118de104a022ee011bdc",
       "bugId": ""
     },
     {
@@ -847,13 +847,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ORG08-04",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "6b335af2c29cc714a25f5fc2a342c97e",
+      "signature": "8d03adf80c2488f5c153bec040e8c37e",
       "bugId": ""
     },
     {
@@ -881,9 +881,9 @@
       "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "bd0d6ba98e65b0a4f4d0ebe96c814762",
+      "signature": "e91a9efccedcdb171b0df02e03541b2d",
       "bugId": ""
     },
     {
@@ -907,13 +907,13 @@
         "列表条数不变"
       ],
       "trace": "F-ORG08-04",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "ca1843abf25369d064678e22e6f5b7d8",
+      "signature": "63e37df9687d05ee2d4d34801689bf62",
       "bugId": ""
     },
     {
@@ -937,13 +937,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-ORG08-04",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "aa12e7edfc81c54161f3c694b3866ccc",
+      "signature": "5e0e1dc32d5441568966dda9116bda8c",
       "bugId": ""
     },
     {
@@ -968,13 +968,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ORG08-05",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "c50d515739a58c6d01787feeb13f777a",
+      "signature": "572274a74fe361dbc6b3977a3dfc20b0",
       "bugId": ""
     },
     {
@@ -1003,9 +1003,9 @@
       "actual": "",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "ec14474672d74e8c299ed698f28836c4",
+      "signature": "475c3a72cfb55eb080f21a9f2ade164d",
       "bugId": ""
     },
     {
@@ -1029,13 +1029,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-ORG08-06",
-      "status": "通过",
-      "actual": "",
+      "status": "跳过",
+      "actual": "依赖环境或前置数据未就绪，执行阻塞",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "d133fc705d41dcd1155435c85b909856",
+      "signature": "0ffd6b8ea7329aa68b9403692b7ea6e0",
       "bugId": ""
     },
     {
@@ -1059,13 +1059,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-ORG08-06",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "950341f474e9b99be40266a6faa71565",
+      "signature": "9e50b6848b68602fdc3da54741f60ff8",
       "bugId": ""
     },
     {
@@ -1093,9 +1093,9 @@
       "actual": "",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "db24390c279d4b2601038d5290ec89ea",
+      "signature": "58a4aef20468c8d57c17fb111bbbd049",
       "bugId": ""
     },
     {
@@ -1119,13 +1119,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "1287b288d080ccf3e759939b0bb87cba",
+      "signature": "267b5a113d24fa688578f02aed6e2501",
       "bugId": ""
     },
     {
@@ -1153,9 +1153,9 @@
       "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "5bb0668be6839684101a099c787c8274",
+      "signature": "e76650f64eac4592b13c73a1da7867a4",
       "bugId": ""
     },
     {
@@ -1179,13 +1179,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "df3c5d3bca8aca1a24226d81c35010da",
+      "signature": "2620cfdad5dd2f979959a8e943ed8f74",
       "bugId": ""
     },
     {
@@ -1213,9 +1213,9 @@
       "actual": "依赖环境或前置数据未就绪，执行阻塞",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "b5ababc3faaf2f38ad5ad24414495fbc",
+      "signature": "e18f5c69f1eea0f71518dbcd6760f28e",
       "bugId": ""
     },
     {
@@ -1243,9 +1243,9 @@
       "actual": "",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "7f13174fc0c321d787bda33b990c34bb",
+      "signature": "8c28aff72085221d0fa3ec5e962ce705",
       "bugId": ""
     },
     {
@@ -1268,13 +1268,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "通过",
-      "actual": "",
+      "status": "跳过",
+      "actual": "依赖环境或前置数据未就绪，执行阻塞",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "8b78b6c29d489a2c7abe24aaddf3f8ef",
+      "signature": "98c88924a941cfcd400c11a71e760d01",
       "bugId": ""
     },
     {
@@ -1301,9 +1301,9 @@
       "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "6e71211c99bd3577ea0447714a3d36d5",
+      "signature": "3a3c9bc59cd42569b0e4291a6971fcd0",
       "bugId": ""
     },
     {
@@ -1325,13 +1325,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "9e57618aeb4c873d829434f93d5f80d2",
+      "signature": "c77f5a511a2a867857d080cac53256ca",
       "bugId": ""
     },
     {
@@ -1353,13 +1353,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "6e6293bf02411fe0f30dc45d12530cbe",
+      "signature": "465f2b66a7ca4ad0f974caa5a8598e66",
       "bugId": ""
     },
     {
@@ -1381,13 +1381,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "a197f36baec4b05a6b128ed362b50250",
+      "signature": "1b3404b252e577196259ba09dcfd926a",
       "bugId": ""
     },
     {
@@ -1412,9 +1412,9 @@
       "actual": "",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "9acb5aea081c2e07aa79aa7d6f2a0ab5",
+      "signature": "dcb3a1a50607a4daa53499de9a14a967",
       "bugId": ""
     },
     {
@@ -1435,13 +1435,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "9218bdd915b76a64e0f64da77be34ec8",
+      "signature": "503343930302d6e69227009dd3766044",
       "bugId": ""
     },
     {
@@ -1466,9 +1466,9 @@
       "actual": "",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "acbd1a170a1c6e36bc651b1a7e88322c",
+      "signature": "08aeb74ea8ce37a29a42f23f4c3d2f29",
       "bugId": ""
     },
     {
@@ -1489,13 +1489,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "7133ebc8a11ad45d0cdfb643575a934d",
+      "signature": "10118d185d9d3174e75626db86af54e8",
       "bugId": ""
     },
     {
@@ -1516,13 +1516,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "12f06ed4e9e7a45ea938ee30fa607d31",
+      "signature": "0d92a4e6d3e16e1911b22db87fd2fc82",
       "bugId": ""
     },
     {
@@ -1543,13 +1543,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ORG08-01",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "1db4a4e32629e3c324112f500f3b3ac4",
+      "signature": "b2260622bb94fe44ff3160335b483cb5",
       "bugId": ""
     },
     {
@@ -1570,13 +1570,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ORG08-02",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "a2754c3638e54a917a530fdbdaaa5721",
+      "signature": "57dfeee66e509cb7a618383a2bc40206",
       "bugId": ""
     },
     {
@@ -1597,13 +1597,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ORG08-03",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "b93473bbec587d6000456b338f01453d",
+      "signature": "611837dbe312f9256fd79c67caf9bf82",
       "bugId": ""
     },
     {
@@ -1624,13 +1624,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ORG08-04",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "8f530a0f25b6817f6cb9c8de9d725e4a",
+      "signature": "1ff77be7c7d7eaf2a4987fa3e9fd8ca2",
       "bugId": ""
     },
     {
@@ -1651,13 +1651,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ORG08-05",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "d91deecd9a7b660d9704f792306d25af",
+      "signature": "853684d1f60f120f7ed046f2ca23d0ca",
       "bugId": ""
     },
     {
@@ -1678,13 +1678,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ORG08-06",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "2d89f665f61e35420bfedc2ef45387c8",
+      "signature": "1d7881ef27a50f15947e4e064456040f",
       "bugId": ""
     },
     {
@@ -1706,13 +1706,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "37a371bf068ac7e93dd84aadc10dcec2",
+      "signature": "3815ae3a094a0352e9fdc9979e160edf",
       "bugId": ""
     },
     {
@@ -1734,13 +1734,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "71da9b8d5fbe1f7d88e84e3266383e31",
+      "signature": "b787b6fcc39519514fb7a4c032a724bb",
       "bugId": ""
     },
     {
@@ -1766,9 +1766,9 @@
       "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "d9d0caa20efddc22e2326842473444f0",
+      "signature": "1d467428ca89be6c38bd2bc86f005ea9",
       "bugId": ""
     },
     {
@@ -1790,13 +1790,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "1f12b9f3e72e8c890772a384539b345c",
+      "signature": "e4d1ebe21849c91b23ec2a3c66fc7311",
       "bugId": ""
     },
     {
@@ -1818,13 +1818,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
       "executor": "刘长荣",
       "studentId": "249971215",
-      "executedAt": "2026-12-30 09:49:07",
+      "executedAt": "2026-12-31 09:39:01",
       "deviceId": "9183-E183-EFCB-B8D2",
-      "signature": "313312e0ebca286045134d0daa244610",
+      "signature": "4a04ae5056b9cab34ac0babf3c15bc04",
       "bugId": ""
     }
   ],
