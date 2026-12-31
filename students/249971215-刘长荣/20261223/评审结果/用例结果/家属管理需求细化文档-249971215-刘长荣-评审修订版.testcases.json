@@ -30,10 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "dddfb9d47abb80211b316b1025c87d7d",
       "bugId": ""
     },
     {
@@ -57,10 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "28e84817eb2e85bfb2e0cefd6fda29a3",
       "bugId": ""
     },
     {
@@ -84,10 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "976bc1c319605a20b615268df638519f",
       "bugId": ""
     },
     {
@@ -112,10 +121,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "5a94f1ee7f0dcf65cffe7e69cea118be",
       "bugId": ""
     },
     {
@@ -139,10 +151,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "4a1e8a8013fa08232b88e3f84d57e276",
       "bugId": ""
     },
     {
@@ -166,10 +181,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "cbd65dcda115853e411eeda540150aaa",
       "bugId": ""
     },
     {
@@ -193,10 +211,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "578183fc2b37d6873db83515062fe78c",
       "bugId": ""
     },
     {
@@ -221,10 +242,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "e5fdd104adc5b01c8c1d65ef6d22da72",
       "bugId": ""
     },
     {
@@ -248,10 +272,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "eebf761d856426fd6c34b910bc136125",
       "bugId": ""
     },
     {
@@ -275,10 +302,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "ff8bcc0106f9b1574098c9b80eac38f6",
       "bugId": ""
     },
     {
@@ -302,10 +332,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "6e6049ef8b9fa51f514b3c5409519204",
       "bugId": ""
     },
     {
@@ -330,10 +363,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "7819852be89611e207162ae6f29c2de3",
       "bugId": ""
     },
     {
@@ -357,10 +393,13 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "ea8114055279f6fd4f055f3bed99962f",
       "bugId": ""
     },
     {
@@ -384,10 +423,13 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "35e12e023dd71a6536fcbe2a7f76f3f4",
       "bugId": ""
     },
     {
@@ -410,10 +452,13 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "c0573b09d8fb11f56e300efd9fd5bcca",
       "bugId": ""
     },
     {
@@ -438,10 +483,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "d30a3e5a8480ca77c4ca88e2dc4613af",
       "bugId": ""
     },
     {
@@ -465,10 +513,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "a2f5e93243f2d4318de6009436b493f4",
       "bugId": ""
     },
     {
@@ -492,10 +543,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "f1ed9ee94bdc31ea6da97ca2b5bc677e",
       "bugId": ""
     },
     {
@@ -520,10 +574,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ORG07-01",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "d3ca4167d4b24e31613bb389ade3f960",
       "bugId": ""
     },
     {
@@ -547,10 +604,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-ORG07-01",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "89cf654e960e72c6c974e0bd3604e045",
       "bugId": ""
     },
     {
@@ -574,10 +634,13 @@
         "列表条数不变"
       ],
       "trace": "F-ORG07-01",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "4c47e0d060d1b9c698cab3868ad10cda",
       "bugId": ""
     },
     {
@@ -601,10 +664,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-ORG07-01",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "94df4a9d65038e133727ed182652fbac",
       "bugId": ""
     },
     {
@@ -628,10 +694,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-ORG07-01",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "df0d98a5fb894b8ee3845286148c784f",
       "bugId": ""
     },
     {
@@ -655,10 +724,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-ORG07-01",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "584a9ded547c6240d4c4d10f0454ec62",
       "bugId": ""
     },
     {
@@ -683,10 +755,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ORG07-02",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "4994f694a7c304232801b64f42f8e095",
       "bugId": ""
     },
     {
@@ -710,10 +785,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-ORG07-02",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "7807da88759925e9dd7f40f44f2f06b0",
       "bugId": ""
     },
     {
@@ -737,10 +815,13 @@
         "列表条数不变"
       ],
       "trace": "F-ORG07-02",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "6ec6014c90ebfdfb880694501eeabd73",
       "bugId": ""
     },
     {
@@ -764,10 +845,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-ORG07-02",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "e3429c5d04e3cfef7f2f6108994ba1b6",
       "bugId": ""
     },
     {
@@ -792,10 +876,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ORG07-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "950b72c48a1a30c904f7816bf33b8e77",
       "bugId": ""
     },
     {
@@ -820,10 +907,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ORG07-04",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "93b46581fe5226954ba1fedfb1280a98",
       "bugId": ""
     },
     {
@@ -847,10 +937,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-ORG07-04",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "3fc112ded5d86038f11bfae38325a51d",
       "bugId": ""
     },
     {
@@ -874,10 +967,13 @@
         "列表条数不变"
       ],
       "trace": "F-ORG07-04",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "416bc6f93303d124185c58fb8b0f3e3c",
       "bugId": ""
     },
     {
@@ -901,10 +997,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-ORG07-04",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "768a26eb1b62795940bc94b0d5f3de61",
       "bugId": ""
     },
     {
@@ -929,10 +1028,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ORG07-05",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "67a15f94abca59b636329fde65c4d203",
       "bugId": ""
     },
     {
@@ -956,10 +1058,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-ORG07-05",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "478a52c642e058a3cfaf0a711c2ff946",
       "bugId": ""
     },
     {
@@ -983,10 +1088,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-ORG07-05",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "5aadbf82c43ff8671b67011edecc9fad",
       "bugId": ""
     },
     {
@@ -1011,10 +1119,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-ORG07-06",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "14ac173bcbe79fea1bdc0bcabc95d358",
       "bugId": ""
     },
     {
@@ -1038,10 +1149,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-ORG07-06",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "2c357012ed183b1ca34a410b73cd4707",
       "bugId": ""
     },
     {
@@ -1065,10 +1179,13 @@
         "列表条数不变"
       ],
       "trace": "F-ORG07-06",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "6699f9f44f8faba80c9c30394f5512b4",
       "bugId": ""
     },
     {
@@ -1092,10 +1209,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-ORG07-06",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "b34faf38eb400c8a08e0fd1ec9d5a01f",
       "bugId": ""
     },
     {
@@ -1119,10 +1239,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "f54c0311ac4f3d6e4ebf30c87673d76b",
       "bugId": ""
     },
     {
@@ -1146,10 +1269,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "a4475099a0e5cb99fdb12396f998024a",
       "bugId": ""
     },
     {
@@ -1173,10 +1299,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "b44aea42ee28710632b31fdacca98b33",
       "bugId": ""
     },
     {
@@ -1200,10 +1329,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "833fcedc22f569fb8b54df4e9eca213a",
       "bugId": ""
     },
     {
@@ -1227,10 +1359,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "f7284747dac85578ce4622000aafd2e3",
       "bugId": ""
     },
     {
@@ -1254,10 +1389,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "af9b760df87d1387553f5c01a830216b",
       "bugId": ""
     },
     {
@@ -1280,10 +1418,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "226a278afb0a3461c5ded8623dbeb2a2",
       "bugId": ""
     },
     {
@@ -1306,10 +1447,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "未通过",
+      "actual": "执行未通过，详见禅道测试单 #1 步骤级执行结果",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "cc9de57a9c5045b51b6822f6bbd59f18",
       "bugId": ""
     },
     {
@@ -1331,10 +1475,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "69fb6c34e75471313d0c548de284138e",
       "bugId": ""
     },
     {
@@ -1356,10 +1503,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "8ac80c94ef4398be4383e6b2dfdefe7f",
       "bugId": ""
     },
     {
@@ -1381,10 +1531,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "1ae71a8eb7f33b9bc80f131e81b1e887",
       "bugId": ""
     },
     {
@@ -1405,10 +1558,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "依赖环境或前置数据未就绪，执行阻塞",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "4d9b1957fd309162f33e1f422d4053f5",
       "bugId": ""
     },
     {
@@ -1429,10 +1585,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "d28e59db35310e6e267c507ed3c69f74",
       "bugId": ""
     },
     {
@@ -1453,10 +1612,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "6e533bd26a0b248ecf1034649da2b0b8",
       "bugId": ""
     },
     {
@@ -1477,10 +1639,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "372af58e18857024966e045e97096d5e",
       "bugId": ""
     },
     {
@@ -1501,10 +1666,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "7664f13ab42ade05f266a125ad2c0de3",
       "bugId": ""
     },
     {
@@ -1525,10 +1693,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ORG07-01",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "3f0c8ac88a23b46ee22fa69b84fca812",
       "bugId": ""
     },
     {
@@ -1549,10 +1720,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ORG07-02",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "cc9c498b3ac93ec54e912ec14eab6df1",
       "bugId": ""
     },
     {
@@ -1573,10 +1747,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ORG07-03",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "ea6ab534a7c4ae3f81bc6fc034dc4979",
       "bugId": ""
     },
     {
@@ -1597,10 +1774,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ORG07-04",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "3a0e488df88c17731ba86af81bdbe16f",
       "bugId": ""
     },
     {
@@ -1621,10 +1801,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ORG07-05",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "7d2ff9743b644a4b9fa97bdfcc91be0b",
       "bugId": ""
     },
     {
@@ -1645,10 +1828,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-ORG07-06",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "dadb13580ce0ab76c4581a5e3c39e43e",
       "bugId": ""
     },
     {
@@ -1670,10 +1856,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "dfb0efa5bbe560fb608ab9ac275bc36e",
       "bugId": ""
     },
     {
@@ -1695,10 +1884,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "23a93931033f7403458ba4a503f9fd56",
       "bugId": ""
     },
     {
@@ -1720,10 +1912,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "aaef0000d00662b893ce2b64ccfdb03b",
       "bugId": ""
     },
     {
@@ -1745,10 +1940,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "40db4fe71a715bcebd67f35fb24d0775",
       "bugId": ""
     },
     {
@@ -1770,10 +1968,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
+      "status": "通过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "executor": "刘长荣",
+      "studentId": "249971215",
+      "executedAt": "2026-12-30 09:49:06",
+      "deviceId": "9183-E183-EFCB-B8D2",
+      "signature": "f748c424aa117f328436662ea3934bfd",
       "bugId": ""
     }
   ],
